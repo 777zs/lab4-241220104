@@ -1,6 +1,7 @@
 // 仓储与事务的实现。
 #include "infra/store.h"
 
+#include <cinttypes>
 #include <cstdint>
 #include <algorithm>
 #include <cstdio>
@@ -131,7 +132,7 @@ std::string Repository::NextEnrollNo() {
   int64_t n = NextId("enrollment");
   char buf[24];
   // 编号形如 E-1001，与实验二时序图里的写法一致
-  snprintf(buf, sizeof(buf), "E-%04lld", static_cast<int64_t>(n));
+  snprintf(buf, sizeof(buf), "E-%04" PRId64, n);
   return buf;
 }
 
@@ -142,9 +143,8 @@ std::string Repository::NextToken() {
 
 std::string Repository::NextSnapshotId() {
   char buf[32];
-  snprintf(buf, sizeof(buf), "SNAP-%lld-%lld",
-           static_cast<int64_t>(ServerClock::Instance().Now()),
-           static_cast<int64_t>(NextId("export_snapshot")));
+  snprintf(buf, sizeof(buf), "SNAP-%" PRId64 "-%" PRId64,
+           ServerClock::Instance().Now(), NextId("export_snapshot"));
   return buf;
 }
 

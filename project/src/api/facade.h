@@ -23,7 +23,8 @@ enum PhoneView {
 // 一次登录后的会话身份，界面顶部与日志的操作人都取这
 // 里
 struct SessionInfo {
-  SessionInfo() : accountId(0), role(ROLE_PARTICIPANT), signedIn(false) {}
+  SessionInfo()
+      : accountId(0), role(ROLE_PARTICIPANT), signedIn(false), loginTime(0) {}
   int64_t accountId;
   std::string name;
   std::string phone;

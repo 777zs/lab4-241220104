@@ -1,4 +1,4 @@
-﻿#!/bin/bash
+#!/bin/bash
 # AFL++ fuzzing of CheckinService::verify on the planted-defect copy.
 set -u
 SRCROOT=/planted/project
@@ -33,7 +33,6 @@ echo "================ afl-fuzz (60s) ================"
 export AFL_SKIP_CPUFREQ=1
 export AFL_I_DONT_CARE_ABOUT_MISSING_CRASHES=1
 export AFL_NO_UI=1
-export ASAN_OPTIONS=detect_leaks=0
 timeout 75 afl-fuzz -i "$OUT/seeds" -o "$FUZZ_OUT" -V 60 \
   -- "$B/fuzz_checkin" @@ > "$OUT/afl_run.log" 2>&1
 

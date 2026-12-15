@@ -1,0 +1,9 @@
+{
+  "1": {
+    "CWE": "N/A",
+    "name": "ModelingErrorOnResidualBound",
+    "File": "test/formal/capacity_invariant.c",
+    "Line": "42",
+    "At": "assert(r >= -4 * total) 报失败，原因是建模断言把残差下界写成了与名额相关；改为固定区间后 5 条性质全部通过，代码本身无缺陷"
+  }
+}

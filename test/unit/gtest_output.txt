@@ -69,7 +69,7 @@ Running main() from ./googletest/src/gtest_main.cc
 [       OK ] StateMachine.ApplyReplacementConfirmClearsNotifyTime (0 ms)
 [ RUN      ] StateMachine.ApplyRejectedKeepsStatusUnchanged
 [       OK ] StateMachine.ApplyRejectedKeepsStatusUnchanged (0 ms)
-[----------] 25 tests from StateMachine (27 ms total)
+[----------] 25 tests from StateMachine (14 ms total)
 
 [----------] 8 tests from Account
 [ RUN      ] Account.DefaultConstructionSetsRoleAndFlags
@@ -79,7 +79,7 @@ Running main() from ./googletest/src/gtest_main.cc
 [ RUN      ] Account.VerifyPasswordFailsWithoutStoredHash
 [       OK ] Account.VerifyPasswordFailsWithoutStoredHash (0 ms)
 [ RUN      ] Account.VerifyPasswordAcceptsMatchingSecret
-[       OK ] Account.VerifyPasswordAcceptsMatchingSecret (51 ms)
+[       OK ] Account.VerifyPasswordAcceptsMatchingSecret (53 ms)
 [ RUN      ] Account.FifthFailureTriggersLock
 [       OK ] Account.FifthFailureTriggersLock (0 ms)
 [ RUN      ] Account.LockExpiresAfterLockWindow
@@ -88,7 +88,7 @@ Running main() from ./googletest/src/gtest_main.cc
 [       OK ] Account.SuccessfulLoginClearsCounters (0 ms)
 [ RUN      ] Account.UnlockClearsLockImmediately
 [       OK ] Account.UnlockClearsLockImmediately (0 ms)
-[----------] 8 tests from Account (58 ms total)
+[----------] 8 tests from Account (59 ms total)
 
 [----------] 3 tests from Roles
 [ RUN      ] Roles.DefaultConstructorsSetRole
@@ -122,7 +122,7 @@ Running main() from ./googletest/src/gtest_main.cc
 [       OK ] Activity.EnrollWindowIsHalfOpen (0 ms)
 [ RUN      ] Activity.CanEnrollNeedsPublishedStateAndOpenWindow
 [       OK ] Activity.CanEnrollNeedsPublishedStateAndOpenWindow (0 ms)
-[----------] 5 tests from Activity (2 ms total)
+[----------] 5 tests from Activity (3 ms total)
 
 [----------] 6 tests from Enrollment
 [ RUN      ] Enrollment.DefaultValuesMatchDesign
@@ -137,7 +137,7 @@ Running main() from ./googletest/src/gtest_main.cc
 [       OK ] Enrollment.CancelRejectedAfterDeadline (0 ms)
 [ RUN      ] Enrollment.CancelRejectedForCheckedInAndTerminalStates
 [       OK ] Enrollment.CancelRejectedForCheckedInAndTerminalStates (0 ms)
-[----------] 6 tests from Enrollment (3 ms total)
+[----------] 6 tests from Enrollment (4 ms total)
 
 [----------] 5 tests from WaitlistQueue
 [ RUN      ] WaitlistQueue.EnqueueReturnsPositionAndMarksWaitlisted
@@ -150,7 +150,7 @@ Running main() from ./googletest/src/gtest_main.cc
 [       OK ] WaitlistQueue.BlockedParticipantsAreTracked (0 ms)
 [ RUN      ] WaitlistQueue.CloseIsStickyAndLoadKeepsOrder
 [       OK ] WaitlistQueue.CloseIsStickyAndLoadKeepsOrder (0 ms)
-[----------] 5 tests from WaitlistQueue (3 ms total)
+[----------] 5 tests from WaitlistQueue (2 ms total)
 
 [----------] 1 test from ReviewRecords
 [ RUN      ] ReviewRecords.DefaultConstructorsZeroIdentifiers
@@ -158,5 +158,5 @@ Running main() from ./googletest/src/gtest_main.cc
 [----------] 1 test from ReviewRecords (0 ms total)
 
 [----------] Global test environment tear-down
-[==========] 63 tests from 10 test suites ran. (111 ms total)
+[==========] 63 tests from 10 test suites ran. (100 ms total)
 [  PASSED  ] 63 tests.

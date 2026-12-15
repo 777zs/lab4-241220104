@@ -1,0 +1,37 @@
+{
+  "1": {
+    "CWE": "CWE-686",
+    "name": "invalidPrintfArgType_sint",
+    "File": "src/common/common.cpp",
+    "Line": "295",
+    "At": "snprintf(buf, sizeof(buf), \"%lld.%02lld\","
+  },
+  "2": {
+    "CWE": "CWE-686",
+    "name": "invalidPrintfArgType_sint",
+    "File": "src/common/common.cpp",
+    "Line": "296",
+    "At": "static_cast<int64_t>(yuan), static_cast<int64_t>(fen));"
+  },
+  "3": {
+    "CWE": "CWE-686",
+    "name": "invalidPrintfArgType_sint",
+    "File": "src/infra/store.cpp",
+    "Line": "134",
+    "At": "snprintf(buf, sizeof(buf), \"E-%04lld\", static_cast<int64_t>(n));"
+  },
+  "4": {
+    "CWE": "CWE-686",
+    "name": "invalidPrintfArgType_sint",
+    "File": "src/infra/store.cpp",
+    "Line": "145",
+    "At": "snprintf(buf, sizeof(buf), \"SNAP-%lld-%lld\","
+  },
+  "5": {
+    "CWE": "CWE-457",
+    "name": "uninitMemberVar",
+    "File": "src/api/facade.h",
+    "Line": "26",
+    "At": "SessionInfo() : accountId(0), role(ROLE_PARTICIPANT), signedIn(false) {}"
+  }
+}

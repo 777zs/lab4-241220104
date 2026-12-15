@@ -74,6 +74,7 @@ Result Facade::Register(const std::string& phone, const std::string& name,
   a->passwordSalt = crypto::MakeSalt();
   a->passwordHash = crypto::HashPassword(password, a->passwordSalt);
   if (!repo()->AddAccount(a)) {
+    delete a;   // 入库失败时释放，避免泄漏
     return RejectCatalog::Of(REJECT_DUPLICATE_SUBMIT, "该手机号已注册");
   }
   audit()->append(LogEntry(LOG_REGISTER, a->accountId, a->phone, "成功",

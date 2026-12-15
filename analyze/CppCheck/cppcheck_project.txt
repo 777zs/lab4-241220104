@@ -1,0 +1,184 @@
+Checking src/api/facade.cpp ...
+src/domain/domain.h:207: [style/noConstructor] The class 'WaitlistQueue' does not declare a constructor although it has private member variables which likely require initialization.
+src/api/facade.h:86: [performance/functionStatic] Technically the member function 'Facade::DescribeTicket' can be static (but you may consider moving to unnamed namespace).
+src/api/facade.h:88: [performance/functionStatic] Technically the member function 'Facade::ReplacementCountdown' can be static (but you may consider moving to unnamed namespace).
+src/services/app.h:21: [style/missingOverride] The function 'append' overrides a function in a base class but is not marked with a 'override' specifier.
+src/services/app.h:22: [style/missingOverride] The function 'query' overrides a function in a base class but is not marked with a 'override' specifier.
+src/services/app.h:64: [style/missingOverride] The function 'deductInTransaction' overrides a function in a base class but is not marked with a 'override' specifier.
+src/services/app.h:65: [style/missingOverride] The function 'releaseAndPromote' overrides a function in a base class but is not marked with a 'override' specifier.
+src/services/app.h:66: [style/missingOverride] The function 'reconcile' overrides a function in a base class but is not marked with a 'override' specifier.
+src/services/app.h:86: [style/missingOverride] The function 'openForm' overrides a function in a base class but is not marked with a 'override' specifier.
+src/services/app.h:88: [style/missingOverride] The function 'submit' overrides a function in a base class but is not marked with a 'override' specifier.
+src/services/app.h:89: [style/missingOverride] The function 'cancel' overrides a function in a base class but is not marked with a 'override' specifier.
+src/services/app.h:91: [style/missingOverride] The function 'joinWaitlist' overrides a function in a base class but is not marked with a 'override' specifier.
+src/services/app.h:94: [style/missingOverride] The function 'confirmReplacement' overrides a function in a base class but is not marked with a 'override' specifier.
+src/services/app.h:99: [style/missingOverride] The function 'MyEnrollments' overrides a function in a base class but is not marked with a 'override' specifier.
+src/services/app.h:116: [style/missingOverride] The function 'verify' overrides a function in a base class but is not marked with a 'override' specifier.
+src/services/app.h:117: [style/missingOverride] The function 'applyRevoke' overrides a function in a base class but is not marked with a 'override' specifier.
+src/services/app.h:119: [style/missingOverride] The function 'executeRevoke' overrides a function in a base class but is not marked with a 'override' specifier.
+src/services/app.h:137: [style/missingOverride] The function 'saveDraft' overrides a function in a base class but is not marked with a 'override' specifier.
+src/services/app.h:138: [style/missingOverride] The function 'submitForReview' overrides a function in a base class but is not marked with a 'override' specifier.
+src/services/app.h:139: [style/missingOverride] The function 'review' overrides a function in a base class but is not marked with a 'override' specifier.
+src/services/app.h:141: [style/missingOverride] The function 'adjustQuota' overrides a function in a base class but is not marked with a 'override' specifier.
+src/services/app.h:142: [style/missingOverride] The function 'stopSale' overrides a function in a base class but is not marked with a 'override' specifier.
+src/services/app.h:143: [style/missingOverride] The function 'cancelActivity' overrides a function in a base class but is not marked with a 'override' specifier.
+src/services/app.h:185: [style/missingOverride] The function 'exportRoster' overrides a function in a base class but is not marked with a 'override' specifier.
+src/services/app.h:187: [style/missingOverride] The function 'download' overrides a function in a base class but is not marked with a 'override' specifier.
+src/api/facade.cpp:279: [style/constVariableReference] Variable 'q' can be declared as reference to const
+src/api/facade.cpp:175: [style/constVariablePointer] Variable 'a' can be declared as pointer to const
+src/api/facade.cpp:201: [style/constVariablePointer] Variable 'a' can be declared as pointer to const
+src/api/facade.cpp:251: [style/constVariablePointer] Variable 'a' can be declared as pointer to const
+1/20 files checked 4% done
+Checking src/common/clock.cpp ...
+Checking src/common/clock.cpp: _WIN32...
+2/20 files checked 5% done
+Checking src/common/common.cpp ...
+src/common/common.cpp:343: [performance/passedByValue] Function parameter 'text' should be passed by const reference.
+3/20 files checked 9% done
+Checking src/common/crypto.cpp ...
+4/20 files checked 11% done
+Checking src/demo.cpp ...
+src/demo.cpp:255: [style/constVariableReference] Variable 'headQ' can be declared as reference to const
+src/demo.cpp:304: [style/constVariableReference] Variable 'q' can be declared as reference to const
+src/demo.cpp:72: [style/constVariablePointer] Variable 't' can be declared as pointer to const
+src/demo.cpp:273: [style/constVariablePointer] Variable 'promoted' can be declared as pointer to const
+src/demo.cpp:390: [style/constVariablePointer] Variable 'before' can be declared as pointer to const
+5/20 files checked 18% done
+Checking src/domain/domain.cpp ...
+src/domain/domain.cpp:46: [performance/useInitializationList] Variable 'displayName' is assigned in constructor body. Consider performing initialization in initialization list.
+src/domain/domain.cpp:143: [performance/useInitializationList] Variable 'name' is assigned in constructor body. Consider performing initialization in initialization list.
+src/domain/domain.cpp:172: [performance/useInitializationList] Variable 'venue' is assigned in constructor body. Consider performing initialization in initialization list.
+src/domain/domain.cpp:190: [performance/useInitializationList] Variable 'title' is assigned in constructor body. Consider performing initialization in initialization list.
+src/domain/domain.cpp:191: [performance/useInitializationList] Variable 'category' is assigned in constructor body. Consider performing initialization in initialization list.
+src/domain/domain.cpp:192: [performance/useInitializationList] Variable 'club' is assigned in constructor body. Consider performing initialization in initialization list.
+src/domain/domain.cpp:193: [performance/useInitializationList] Variable 'campus' is assigned in constructor body. Consider performing initialization in initialization list.
+src/domain/domain.cpp:595: [performance/useInitializationList] Variable 'objectId' is assigned in constructor body. Consider performing initialization in initialization list.
+src/domain/domain.cpp:596: [performance/useInitializationList] Variable 'result' is assigned in constructor body. Consider performing initialization in initialization list.
+src/domain/domain.cpp:597: [performance/useInitializationList] Variable 'detail' is assigned in constructor body. Consider performing initialization in initialization list.
+src/domain/domain.h:267: [performance/functionStatic] Technically the member function 'EnrollmentStateMachine::IsForbidden' can be static (but you may consider moving to unnamed namespace).
+src/domain/domain.cpp:43: [style/funcArgNamesDifferent] Function 'Account' argument 4 names different: declaration 'role' definition 'r'.
+src/domain/domain.cpp:112: [style/funcArgNamesDifferent] Function 'TicketChecker' argument 4 names different: declaration 'authorizedActivity' definition 'activity'.
+src/domain/domain.cpp:138: [style/funcArgNamesDifferent] Function 'TicketType' argument 2 names different: declaration 'sessionId' definition 'sess'.
+src/domain/domain.cpp:138: [style/funcArgNamesDifferent] Function 'TicketType' argument 3 names different: declaration 'name' definition 'n'.
+src/domain/domain.cpp:139: [style/funcArgNamesDifferent] Function 'TicketType' argument 4 names different: declaration 'totalCount' definition 'total'.
+src/domain/domain.cpp:139: [style/funcArgNamesDifferent] Function 'TicketType' argument 5 names different: declaration 'price' definition 'p'.
+src/domain/domain.cpp:139: [style/funcArgNamesDifferent] Function 'TicketType' argument 6 names different: declaration 'perUserLimit' definition 'limit'.
+src/domain/domain.cpp:139: [style/funcArgNamesDifferent] Function 'TicketType' argument 7 names different: declaration 'freeTicket' definition 'free'.
+src/domain/domain.cpp:164: [style/funcArgNamesDifferent] Function 'ActivitySession' argument 2 names different: declaration 'activityId' definition 'act'.
+src/domain/domain.cpp:164: [style/funcArgNamesDifferent] Function 'ActivitySession' argument 3 names different: declaration 'seqNo' definition 'no'.
+src/domain/domain.cpp:165: [style/funcArgNamesDifferent] Function 'ActivitySession' argument 4 names different: declaration 'beginTime' definition 'begin'.
+src/domain/domain.cpp:165: [style/funcArgNamesDifferent] Function 'ActivitySession' argument 5 names different: declaration 'endTime' definition 'end'.
+src/domain/domain.cpp:166: [style/funcArgNamesDifferent] Function 'ActivitySession' argument 6 names different: declaration 'venue' definition 'v'.
+src/domain/domain.cpp:185: [style/funcArgNamesDifferent] Function 'Activity' argument 2 names different: declaration 'organizerId' definition 'org'.
+src/domain/domain.cpp:185: [style/funcArgNamesDifferent] Function 'Activity' argument 3 names different: declaration 'title' definition 't'.
+src/domain/domain.cpp:186: [style/funcArgNamesDifferent] Function 'Activity' argument 4 names different: declaration 'category' definition 'cat'.
+src/domain/domain.cpp:186: [style/funcArgNamesDifferent] Function 'Activity' argument 5 names different: declaration 'club' definition 'c'.
+src/domain/domain.cpp:187: [style/funcArgNamesDifferent] Function 'Activity' argument 6 names different: declaration 'campus' definition 'camp'.
+src/domain/domain.cpp:187: [style/funcArgNamesDifferent] Function 'Activity' argument 7 names different: declaration 'enrollStartTime' definition 'start'.
+src/domain/domain.cpp:187: [style/funcArgNamesDifferent] Function 'Activity' argument 8 names different: declaration 'enrollEndTime' definition 'end'.
+src/domain/domain.cpp:324: [style/funcArgNamesDifferent] Function 'invariantHolds' argument 3 names different: declaration 'confirmedCount' definition 'confirmed'.
+src/domain/domain.cpp:324: [style/funcArgNamesDifferent] Function 'invariantHolds' argument 4 names different: declaration 'pendingPayCount' definition 'pendingPay'.
+src/domain/domain.cpp:325: [style/funcArgNamesDifferent] Function 'invariantHolds' argument 5 names different: declaration 'replacementPendingCount' definition 'replacementPending'.
+src/domain/domain.cpp:330: [style/funcArgNamesDifferent] Function 'Residual' argument 3 names different: declaration 'confirmedCount' definition 'confirmed'.
+src/domain/domain.cpp:331: [style/funcArgNamesDifferent] Function 'Residual' argument 4 names different: declaration 'pendingPayCount' definition 'pendingPay'.
+src/domain/domain.cpp:331: [style/funcArgNamesDifferent] Function 'Residual' argument 5 names different: declaration 'replacementPendingCount' definition 'replacementPending'.
+src/domain/domain.cpp:342: [style/funcArgNamesDifferent] Function 'DescribeBound' argument 1 names different: declaration 'remainingCount' definition 'remaining'.
+src/domain/domain.cpp:342: [style/funcArgNamesDifferent] Function 'DescribeBound' argument 2 names different: declaration 'confirmedCount' definition 'confirmed'.
+src/domain/domain.cpp:343: [style/funcArgNamesDifferent] Function 'DescribeBound' argument 3 names different: declaration 'pendingPayCount' definition 'pendingPay'.
+src/domain/domain.cpp:344: [style/funcArgNamesDifferent] Function 'DescribeBound' argument 4 names different: declaration 'replacementPendingCount' definition 'replacementPending'.
+src/domain/domain.cpp:590: [style/funcArgNamesDifferent] Function 'LogEntry' argument 1 names different: declaration 'type' definition 't'.
+src/domain/domain.cpp:590: [style/funcArgNamesDifferent] Function 'LogEntry' argument 2 names different: declaration 'operatorId' definition 'op'.
+src/domain/domain.cpp:590: [style/funcArgNamesDifferent] Function 'LogEntry' argument 3 names different: declaration 'objectId' definition 'obj'.
+src/domain/domain.cpp:591: [style/funcArgNamesDifferent] Function 'LogEntry' argument 4 names different: declaration 'result' definition 'res'.
+src/domain/domain.cpp:591: [style/funcArgNamesDifferent] Function 'LogEntry' argument 5 names different: declaration 'detail' definition 'd'.
+6/20 files checked 25% done
+Checking src/infra/csv_store.cpp ...
+7/20 files checked 31% done
+Checking src/infra/seed.cpp ...
+src/infra/seed.cpp:48: [style/constParameterPointer] Parameter 'who' can be declared as pointer to const
+8/20 files checked 36% done
+Checking src/infra/store.cpp ...
+src/infra/store.cpp:31: [performance/useInitializationList] Variable 'label_' is assigned in constructor body. Consider performing initialization in initialization list.
+src/infra/store.cpp:103: [performance/useInitializationList] Variable 'dataDir_' is assigned in constructor body. Consider performing initialization in initialization list.
+src/infra/store.h:159: [performance/functionStatic] Technically the member function 'Repository::NextToken' can be static (but you may consider moving to unnamed namespace).
+src/infra/store.h:175: [performance/functionStatic] Technically the member function 'Repository::HasSavedData' can be static (but you may consider moving to unnamed namespace).
+src/infra/store.cpp:248: [style/funcArgNamesDifferent] Function 'TicketTypesOfActivity' argument 1 names different: declaration 'activityId' definition 'act'.
+src/infra/store.cpp:302: [style/funcArgNamesDifferent] Function 'EnrollmentsOfActivity' argument 1 names different: declaration 'activityId' definition 'act'.
+src/infra/store.cpp:311: [style/funcArgNamesDifferent] Function 'EnrollmentsOfTicket' argument 1 names different: declaration 'ticketTypeId' definition 'tid'.
+src/infra/store.cpp:320: [style/funcArgNamesDifferent] Function 'ActiveEnrollments' argument 1 names different: declaration 'ticketTypeId' definition 'tid'.
+src/infra/store.cpp:47: [style/constVariablePointer] Variable 'e' can be declared as pointer to const
+src/infra/store.cpp:516: [style/constVariablePointer] Variable 't' can be declared as pointer to const
+9/20 files checked 42% done
+Checking src/main.cpp ...
+10/20 files checked 44% done
+Checking src/services/core_services.cpp ...
+11/20 files checked 47% done
+Checking src/services/enrollment_service.cpp ...
+src/services/app.h:102: [performance/functionStatic] Technically the member function 'EnrollmentService::validateFields' can be static (but you may consider moving to unnamed namespace).
+src/services/app.h:103: [performance/functionStatic] Technically the member function 'EnrollmentService::checkDeadlineAndSale' can be static (but you may consider moving to unnamed namespace).
+src/services/enrollment_service.cpp:207: [style/constVariableReference] Variable 'q' can be declared as reference to const
+src/services/enrollment_service.cpp:329: [style/constVariableReference] Variable 'q' can be declared as reference to const
+src/services/enrollment_service.cpp:36: [style/constVariablePointer] Variable 't' can be declared as pointer to const
+src/services/enrollment_service.cpp:37: [style/constVariablePointer] Variable 's' can be declared as pointer to const
+src/services/enrollment_service.cpp:91: [style/constVariablePointer] Variable 'a' can be declared as pointer to const
+src/services/enrollment_service.cpp:103: [style/constVariablePointer] Variable 'dup' can be declared as pointer to const
+src/services/enrollment_service.cpp:318: [style/constVariablePointer] Variable 't' can be declared as pointer to const
+src/services/enrollment_service.cpp:323: [style/constVariablePointer] Variable 'a' can be declared as pointer to const
+src/services/enrollment_service.cpp:346: [style/constVariablePointer] Variable 'mine' can be declared as pointer to const
+src/services/enrollment_service.cpp:416: [style/constVariablePointer] Variable 't' can be declared as pointer to const
+12/20 files checked 54% done
+Checking src/services/jobs.cpp ...
+13/20 files checked 57% done
+Checking src/services/review_export.cpp ...
+src/services/review_export.cpp:85: [style/constVariablePointer] Variable 'op' can be declared as pointer to const
+src/services/review_export.cpp:123: [style/constVariablePointer] Variable 'a' can be declared as pointer to const
+src/services/review_export.cpp:158: [style/constVariablePointer] Variable 'op' can be declared as pointer to const
+src/services/review_export.cpp:185: [style/constVariablePointer] Variable 'o' can be declared as pointer to const
+src/services/review_export.cpp:202: [style/constVariablePointer] Variable 'a' can be declared as pointer to const
+src/services/review_export.cpp:235: [style/constVariablePointer] Variable 'op' can be declared as pointer to const
+src/services/review_export.cpp:282: [style/constVariablePointer] Variable 'a' can be declared as pointer to const
+src/services/review_export.cpp:284: [style/constVariablePointer] Variable 'op' can be declared as pointer to const
+src/services/review_export.cpp:303: [style/constParameterPointer] Parameter 'x' can be declared as pointer to const
+src/services/review_export.cpp:303: [style/constParameterPointer] Parameter 'y' can be declared as pointer to const
+src/services/review_export.cpp:415: [style/constVariablePointer] Variable 'e' can be declared as pointer to const
+14/20 files checked 64% done
+Checking src/services/support_services.cpp ...
+src/services/support_services.cpp:70: [style/constVariablePointer] Variable 'checker' can be declared as pointer to const
+src/services/support_services.cpp:185: [style/constVariablePointer] Variable 'e' can be declared as pointer to const
+src/services/support_services.cpp:221: [style/constVariablePointer] Variable 'a' can be declared as pointer to const
+src/services/support_services.cpp:287: [style/constVariablePointer] Variable 'old' can be declared as pointer to const
+src/services/support_services.cpp:322: [style/constVariablePointer] Variable 'a0' can be declared as pointer to const
+src/services/support_services.cpp:408: [style/constVariablePointer] Variable 'org' can be declared as pointer to const
+src/services/support_services.cpp:409: [style/constVariablePointer] Variable 'a' can be declared as pointer to const
+15/20 files checked 72% done
+Checking src/tests.cpp ...
+src/tests.cpp:559: [style/knownArgument] Argument '!R()->Refunds(s.activityOpen,false).empty()||true' to function Check is always 1. It does not matter what value 's.activityOpen' has.
+src/tests.cpp:160: [style/constVariablePointer] Variable 'made' can be declared as pointer to const
+src/tests.cpp:194: [style/constVariablePointer] Variable 't' can be declared as pointer to const
+src/tests.cpp:256: [style/constVariablePointer] Variable 'acc' can be declared as pointer to const
+src/tests.cpp:264: [style/constVariablePointer] Variable 'promoted' can be declared as pointer to const
+src/tests.cpp:275: [style/constVariablePointer] Variable 'e' can be declared as pointer to const
+src/tests.cpp:318: [style/constVariablePointer] Variable 'a' can be declared as pointer to const
+src/tests.cpp:351: [style/constVariablePointer] Variable 'e' can be declared as pointer to const
+src/tests.cpp:411: [style/constVariablePointer] Variable 't' can be declared as pointer to const
+16/20 files checked 82% done
+Checking src/ui/console.cpp ...
+Checking src/ui/console.cpp: _WIN32...
+17/20 files checked 84% done
+Checking src/ui/screens.cpp ...
+src/ui/screens.h:18: [performance/functionStatic] Technically the member function 'ConsoleApp::Banner' can be static (but you may consider moving to unnamed namespace).
+src/ui/screens.cpp:197: [style/constVariablePointer] Variable 'se' can be declared as pointer to const
+src/ui/screens.cpp:274: [style/constVariablePointer] Variable 'e' can be declared as pointer to const
+18/20 files checked 88% done
+Checking src/ui/screens_manage.cpp ...
+src/ui/screens.h:44: [style/functionConst] Technically the member function 'ConsoleApp::MenuForRole' can be const.
+src/ui/screens_manage.cpp:123: [style/constVariablePointer] Variable 't' can be declared as pointer to const
+src/ui/screens_manage.cpp:200: [style/constVariablePointer] Variable 'ck' can be declared as pointer to const
+src/ui/screens_manage.cpp:210: [style/constVariablePointer] Variable 'o' can be declared as pointer to const
+src/ui/screens_manage.cpp:276: [style/constVariablePointer] Variable 'me' can be declared as pointer to const
+src/ui/screens_manage.cpp:352: [style/constVariablePointer] Variable 'me' can be declared as pointer to const
+19/20 files checked 95% done
+Checking src/ui/screens_ops.cpp ...
+src/ui/screens_ops.cpp:61: [style/constVariablePointer] Variable 'me' can be declared as pointer to const
+src/ui/screens_ops.cpp:195: [style/constVariablePointer] Variable 'me' can be declared as pointer to const
+20/20 files checked 100% done

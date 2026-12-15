@@ -1,0 +1,22 @@
+Running propositional reduction
+Post-processing
+Runtime Post-process: 2.756e-06s
+Solving with MiniSAT 2.2.1 with simplifier
+1464 variables, 2202 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Solver: 0.00238829s
+Runtime decision procedure: 0.00307974s
+Running propositional reduction
+Solving with MiniSAT 2.2.1 with simplifier
+1464 variables, 675 clauses
+SAT checker: instance is UNSATISFIABLE
+Runtime Solver: 0.000446678s
+Runtime decision procedure: 0.000457059s
+
+** Results:
+name_suffix_check.c function main
+[main.assertion.1] line 30 assertion pos <= len: SUCCESS
+[main.assertion.2] line 35 assertion bad <= len: FAILURE
+
+** 1 of 2 failed (2 iterations)
+VERIFICATION FAILED

@@ -2,6 +2,7 @@
 // 具。
 #include "common/common.h"
 
+#include <cinttypes>
 #include <cstdint>
 #include <cctype>
 #include <cstdio>
@@ -222,6 +223,8 @@ bool ParseInt(const std::string& text, int* out) {
   char* end = NULL;
   int64_t v = static_cast<int64_t>(strtoll(s.c_str(), &end, 10));
   if (end == s.c_str() || *end != '\0') return false;
+  // 超出 int 表示范围时拒绝，避免静默截断成相反数
+  if (v > 2147483647LL || v < -2147483648LL) return false;
   *out = static_cast<int>(v);
   return true;
 }
@@ -286,14 +289,13 @@ std::string Num(int64_t v) {
 
 std::string Yuan(int64_t cents) {
   char buf[32];
-  int64_t yuan = cents / 100;
-  int64_t fen = cents % 100;
-  if (cents < 0) {
-    yuan = -yuan;
-    fen = -fen;
-  }
-  snprintf(buf, sizeof(buf), "%lld.%02lld",
-           static_cast<int64_t>(yuan), static_cast<int64_t>(fen));
+  // 先取绝对值再拼符号：负数金额保留负号，分位不出现负号
+  bool negative = cents < 0;
+  int64_t absolute = negative ? -cents : cents;
+  int64_t yuan = absolute / 100;
+  int64_t fen = absolute % 100;
+  snprintf(buf, sizeof(buf), "%s%" PRId64 ".%02" PRId64,
+           negative ? "-" : "", yuan, fen);
   return buf;
 }
 

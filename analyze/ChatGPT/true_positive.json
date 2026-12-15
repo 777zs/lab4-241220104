@@ -1,0 +1,37 @@
+{
+  "1": {
+    "CWE": "CWE-561",
+    "name": "UnreachableBranchInRequestCancel",
+    "File": "src/domain/domain.cpp",
+    "Line": "272",
+    "At": "if (status == ENR_CHECKED_IN) { ... } 位于通用拒绝分支之后，永远不执行"
+  },
+  "2": {
+    "CWE": "CWE-682",
+    "name": "NegativeAmountLosesSign",
+    "File": "src/common/common.cpp",
+    "Line": "291",
+    "At": "if (cents < 0) { yuan = -yuan; fen = -fen; } 取绝对值后未补负号"
+  },
+  "3": {
+    "CWE": "CWE-401",
+    "name": "MemoryLeakOnRegisterFailure",
+    "File": "src/api/facade.cpp",
+    "Line": "76",
+    "At": "if (!repo()->AddAccount(a)) { return RejectCatalog::Of(...); } 未释放 a"
+  },
+  "4": {
+    "CWE": "CWE-197",
+    "name": "NumericTruncationOnParseInt",
+    "File": "src/common/common.cpp",
+    "Line": "220",
+    "At": "*out = static_cast<int>(v); 超过 int 范围时静默截断"
+  },
+  "5": {
+    "CWE": "CWE-191",
+    "name": "SizeUnderflowOnNameSuffix",
+    "File": "src/services/support_services.cpp",
+    "Line": "89",
+    "At": "hits = MatchByNameSuffix(key.substr(key.size() - 4)); 长度小于 4 时下标下溢"
+  }
+}

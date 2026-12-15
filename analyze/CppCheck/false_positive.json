@@ -1,0 +1,37 @@
+{
+  "1": {
+    "CWE": "N/A",
+    "name": "constVariablePointer",
+    "File": "src/api/facade.cpp",
+    "Line": "175",
+    "At": "Variable 'a' can be declared as pointer to const"
+  },
+  "2": {
+    "CWE": "N/A",
+    "name": "funcArgNamesDifferent",
+    "File": "src/domain/domain.cpp",
+    "Line": "43",
+    "At": "Function 'Account' argument 4 names different: declaration 'role' definition 'r'."
+  },
+  "3": {
+    "CWE": "N/A",
+    "name": "missingOverride",
+    "File": "src/services/app.h",
+    "Line": "21",
+    "At": "The function 'append' overrides a function in a base class but is not marked with a 'override' specifier."
+  },
+  "4": {
+    "CWE": "N/A",
+    "name": "useInitializationList",
+    "File": "src/domain/domain.cpp",
+    "Line": "46",
+    "At": "Variable 'displayName' is assigned in constructor body. Consider performing initialization in initialization list."
+  },
+  "5": {
+    "CWE": "N/A",
+    "name": "functionStatic",
+    "File": "src/api/facade.h",
+    "Line": "86",
+    "At": "Technically the member function 'Facade::DescribeTicket' can be static"
+  }
+}

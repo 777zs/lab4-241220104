@@ -260,6 +260,11 @@ bool Enrollment::active() const {
 
 Result Enrollment::requestCancel(int64_t nowSeconds,
                                  int64_t enrollEndTime) const {
+  // 已签到先单独判定，否则会被下面的通用拒绝分支吞掉
+  if (status == ENR_CHECKED_IN) {
+    return RejectCatalog::Of(REJECT_STATE_FORBIDDEN,
+                             "已签到记录须走撤销签到审批（界面7）");
+  }
   if (status != ENR_CONFIRMED && status != ENR_PENDING_PAYMENT &&
       status != ENR_WAITLISTED && status != ENR_REPLACEMENT_PENDING) {
     return RejectCatalog::Of(REJECT_STATE_FORBIDDEN,
@@ -268,10 +273,6 @@ Result Enrollment::requestCancel(int64_t nowSeconds,
   }
   if (status == ENR_CONFIRMED && nowSeconds >= enrollEndTime) {
     return RejectCatalog::Of(REJECT_DEADLINE_PASSED);
-  }
-  if (status == ENR_CHECKED_IN) {
-    return RejectCatalog::Of(REJECT_STATE_FORBIDDEN,
-                             "已签到记录须走撤销签到审批（界面7）");
   }
   return Result::Success("可以取消");
 }

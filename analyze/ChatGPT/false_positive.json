@@ -1,0 +1,37 @@
+{
+  "1": {
+    "CWE": "N/A",
+    "name": "FalseRaceOnFailedAttempts",
+    "File": "src/domain/domain.h",
+    "Line": "48",
+    "At": "模型认为 failedAttempts 在多线程下有竞态；实际登录流程单线程串行，无并发写入"
+  },
+  "2": {
+    "CWE": "N/A",
+    "name": "FalseLeakOnWaitlistQueue",
+    "File": "src/domain/domain.h",
+    "Line": "207",
+    "At": "模型认为 WaitlistQueue 缺少析构函数会泄漏；成员均为值类型容器，无需手工释放"
+  },
+  "3": {
+    "CWE": "N/A",
+    "name": "FalseOverflowOnYuanBuffer",
+    "File": "src/common/common.cpp",
+    "Line": "288",
+    "At": "模型认为 buf[32] 不足以容纳金额；int64_t 的最大十进制长度加符号与小数点为 21 字符"
+  },
+  "4": {
+    "CWE": "N/A",
+    "name": "FalseMissingActivityCheck",
+    "File": "src/domain/domain.cpp",
+    "Line": "261",
+    "At": "模型认为 requestCancel 应校验活动状态；该判定按设计放在 CapacityService，需求 REQ-008"
+  },
+  "5": {
+    "CWE": "N/A",
+    "name": "FalseSnapshotIdCollision",
+    "File": "src/infra/store.cpp",
+    "Line": "143",
+    "At": "模型认为同一秒导出的快照号会碰撞；编号由时间戳与自增序列拼接，序列保证唯一"
+  }
+}
