@@ -1,0 +1,31 @@
+src/common/common.cpp:296:12: warning: format specifies type 'long long' but the argument has type 'int64_t' (aka 'long') [-Wformat]
+  295 |   snprintf(buf, sizeof(buf), "%lld.%02lld",
+      |                               ~~~~
+      |                               %ld
+  296 |            static_cast<int64_t>(yuan), static_cast<int64_t>(fen));
+      |            ^~~~~~~~~~~~~~~~~~~~~~~~~~
+src/common/common.cpp:296:40: warning: format specifies type 'long long' but the argument has type 'int64_t' (aka 'long') [-Wformat]
+  295 |   snprintf(buf, sizeof(buf), "%lld.%02lld",
+      |                                    ~~~~~~
+      |                                    %02ld
+  296 |            static_cast<int64_t>(yuan), static_cast<int64_t>(fen));
+      |                                        ^~~~~~~~~~~~~~~~~~~~~~~~~
+2 warnings generated.
+src/infra/store.cpp:134:42: warning: format specifies type 'long long' but the argument has type 'int64_t' (aka 'long') [-Wformat]
+  134 |   snprintf(buf, sizeof(buf), "E-%04lld", static_cast<int64_t>(n));
+      |                                 ~~~~~~   ^~~~~~~~~~~~~~~~~~~~~~~
+      |                                 %04ld
+src/infra/store.cpp:146:12: warning: format specifies type 'long long' but the argument has type 'int64_t' (aka 'long') [-Wformat]
+  145 |   snprintf(buf, sizeof(buf), "SNAP-%lld-%lld",
+      |                                    ~~~~
+      |                                    %ld
+  146 |            static_cast<int64_t>(ServerClock::Instance().Now()),
+      |            ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+src/infra/store.cpp:147:12: warning: format specifies type 'long long' but the argument has type 'int64_t' (aka 'long') [-Wformat]
+  145 |   snprintf(buf, sizeof(buf), "SNAP-%lld-%lld",
+      |                                         ~~~~
+      |                                         %ld
+  146 |            static_cast<int64_t>(ServerClock::Instance().Now()),
+  147 |            static_cast<int64_t>(NextId("export_snapshot")));
+      |            ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+3 warnings generated.

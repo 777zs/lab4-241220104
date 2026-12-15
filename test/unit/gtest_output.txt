@@ -1,0 +1,162 @@
+Running main() from ./googletest/src/gtest_main.cc
+[==========] Running 63 tests from 10 test suites.
+[----------] Global test environment set-up.
+[----------] 7 tests from CapacityRule
+[ RUN      ] CapacityRule.BalancedCounterHasZeroResidual
+[       OK ] CapacityRule.BalancedCounterHasZeroResidual (0 ms)
+[ RUN      ] CapacityRule.OverDeductedCounterHasPositiveResidual
+[       OK ] CapacityRule.OverDeductedCounterHasPositiveResidual (0 ms)
+[ RUN      ] CapacityRule.UnderReleasedCounterHasNegativeResidual
+[       OK ] CapacityRule.UnderReleasedCounterHasNegativeResidual (0 ms)
+[ RUN      ] CapacityRule.ZeroQuotaIsBalancedWhenNothingOccupied
+[       OK ] CapacityRule.ZeroQuotaIsBalancedWhenNothingOccupied (0 ms)
+[ RUN      ] CapacityRule.LowerBoundAcceptsEqualAndHigherQuota
+[       OK ] CapacityRule.LowerBoundAcceptsEqualAndHigherQuota (0 ms)
+[ RUN      ] CapacityRule.LowerBoundRejectsQuotaBelowOccupancy
+[       OK ] CapacityRule.LowerBoundRejectsQuotaBelowOccupancy (0 ms)
+[ RUN      ] CapacityRule.DescribeBoundListsEveryComponent
+[       OK ] CapacityRule.DescribeBoundListsEveryComponent (0 ms)
+[----------] 7 tests from CapacityRule (3 ms total)
+
+[----------] 25 tests from StateMachine
+[ RUN      ] StateMachine.ConfirmedHasFourTargets
+[       OK ] StateMachine.ConfirmedHasFourTargets (0 ms)
+[ RUN      ] StateMachine.PendingPaymentHasThreeTargets
+[       OK ] StateMachine.PendingPaymentHasThreeTargets (0 ms)
+[ RUN      ] StateMachine.WaitlistedHasThreeTargets
+[       OK ] StateMachine.WaitlistedHasThreeTargets (0 ms)
+[ RUN      ] StateMachine.TerminalStatesHaveNoTargets
+[       OK ] StateMachine.TerminalStatesHaveNoTargets (0 ms)
+[ RUN      ] StateMachine.ForbiddenEdgesAreMarked
+[       OK ] StateMachine.ForbiddenEdgesAreMarked (0 ms)
+[ RUN      ] StateMachine.AllowedEdgesAreNotForbidden
+[       OK ] StateMachine.AllowedEdgesAreNotForbidden (0 ms)
+[ RUN      ] StateMachine.PendingToConfirmedNeedsOrganizerOrAdmin
+[       OK ] StateMachine.PendingToConfirmedNeedsOrganizerOrAdmin (0 ms)
+[ RUN      ] StateMachine.CheckinNeedsCheckerOrAdmin
+[       OK ] StateMachine.CheckinNeedsCheckerOrAdmin (0 ms)
+[ RUN      ] StateMachine.UndoCheckinIsAdminOnly
+[       OK ] StateMachine.UndoCheckinIsAdminOnly (0 ms)
+[ RUN      ] StateMachine.AbsentMarkedByJobOrAdminOnly
+[       OK ] StateMachine.AbsentMarkedByJobOrAdminOnly (0 ms)
+[ RUN      ] StateMachine.ReplacementConfirmedByParticipantOnly
+[       OK ] StateMachine.ReplacementConfirmedByParticipantOnly (0 ms)
+[ RUN      ] StateMachine.ReplacementAbandonedByParticipantOrSystem
+[       OK ] StateMachine.ReplacementAbandonedByParticipantOrSystem (0 ms)
+[ RUN      ] StateMachine.PromotionTriggeredByJobOrSystemOnly
+[       OK ] StateMachine.PromotionTriggeredByJobOrSystemOnly (0 ms)
+[ RUN      ] StateMachine.WaitlistClosedByJobOrSystemOnly
+[       OK ] StateMachine.WaitlistClosedByJobOrSystemOnly (0 ms)
+[ RUN      ] StateMachine.RefundMarkedByOrganizerOrAdminOnly
+[       OK ] StateMachine.RefundMarkedByOrganizerOrAdminOnly (0 ms)
+[ RUN      ] StateMachine.SameStateIsRejected
+[       OK ] StateMachine.SameStateIsRejected (0 ms)
+[ RUN      ] StateMachine.ForbiddenEdgeIsRejectedBeforeActorCheck
+[       OK ] StateMachine.ForbiddenEdgeIsRejectedBeforeActorCheck (0 ms)
+[ RUN      ] StateMachine.EdgeOutsideListIsRejected
+[       OK ] StateMachine.EdgeOutsideListIsRejected (0 ms)
+[ RUN      ] StateMachine.StateWithoutOutgoingEdgesIsRejected
+[       OK ] StateMachine.StateWithoutOutgoingEdgesIsRejected (0 ms)
+[ RUN      ] StateMachine.ApplyCheckinStampsTimeAndOperator
+[       OK ] StateMachine.ApplyCheckinStampsTimeAndOperator (0 ms)
+[ RUN      ] StateMachine.ApplyUndoCheckinClearsStamp
+[       OK ] StateMachine.ApplyUndoCheckinClearsStamp (0 ms)
+[ RUN      ] StateMachine.ApplyCancelStampsCancelTime
+[       OK ] StateMachine.ApplyCancelStampsCancelTime (0 ms)
+[ RUN      ] StateMachine.ApplyPromotionStampsNotifyTime
+[       OK ] StateMachine.ApplyPromotionStampsNotifyTime (0 ms)
+[ RUN      ] StateMachine.ApplyReplacementConfirmClearsNotifyTime
+[       OK ] StateMachine.ApplyReplacementConfirmClearsNotifyTime (0 ms)
+[ RUN      ] StateMachine.ApplyRejectedKeepsStatusUnchanged
+[       OK ] StateMachine.ApplyRejectedKeepsStatusUnchanged (0 ms)
+[----------] 25 tests from StateMachine (27 ms total)
+
+[----------] 8 tests from Account
+[ RUN      ] Account.DefaultConstructionSetsRoleAndFlags
+[       OK ] Account.DefaultConstructionSetsRoleAndFlags (0 ms)
+[ RUN      ] Account.ParameterizedConstructionCopiesIdentity
+[       OK ] Account.ParameterizedConstructionCopiesIdentity (0 ms)
+[ RUN      ] Account.VerifyPasswordFailsWithoutStoredHash
+[       OK ] Account.VerifyPasswordFailsWithoutStoredHash (0 ms)
+[ RUN      ] Account.VerifyPasswordAcceptsMatchingSecret
+[       OK ] Account.VerifyPasswordAcceptsMatchingSecret (51 ms)
+[ RUN      ] Account.FifthFailureTriggersLock
+[       OK ] Account.FifthFailureTriggersLock (0 ms)
+[ RUN      ] Account.LockExpiresAfterLockWindow
+[       OK ] Account.LockExpiresAfterLockWindow (0 ms)
+[ RUN      ] Account.SuccessfulLoginClearsCounters
+[       OK ] Account.SuccessfulLoginClearsCounters (0 ms)
+[ RUN      ] Account.UnlockClearsLockImmediately
+[       OK ] Account.UnlockClearsLockImmediately (0 ms)
+[----------] 8 tests from Account (58 ms total)
+
+[----------] 3 tests from Roles
+[ RUN      ] Roles.DefaultConstructorsSetRole
+[       OK ] Roles.DefaultConstructorsSetRole (0 ms)
+[ RUN      ] Roles.OrganizerCanCreateOnlyWhenApproved
+[       OK ] Roles.OrganizerCanCreateOnlyWhenApproved (0 ms)
+[ RUN      ] Roles.CheckerCarriesAuthorizedActivity
+[       OK ] Roles.CheckerCarriesAuthorizedActivity (0 ms)
+[----------] 3 tests from Roles (2 ms total)
+
+[----------] 2 tests from TicketType
+[ RUN      ] TicketType.SoldOutAndSaleStateFollowCounters
+[       OK ] TicketType.SoldOutAndSaleStateFollowCounters (0 ms)
+[ RUN      ] TicketType.OccupancyAndWaitlistAreReadable
+[       OK ] TicketType.OccupancyAndWaitlistAreReadable (0 ms)
+[----------] 2 tests from TicketType (1 ms total)
+
+[----------] 1 test from ActivitySession
+[ RUN      ] ActivitySession.ParameterizedConstructionCopiesSchedule
+[       OK ] ActivitySession.ParameterizedConstructionCopiesSchedule (0 ms)
+[----------] 1 test from ActivitySession (0 ms total)
+
+[----------] 5 tests from Activity
+[ RUN      ] Activity.DraftCanBeSubmittedWithValidSchedule
+[       OK ] Activity.DraftCanBeSubmittedWithValidSchedule (0 ms)
+[ RUN      ] Activity.SubmitRejectedWhenScheduleIncomplete
+[       OK ] Activity.SubmitRejectedWhenScheduleIncomplete (0 ms)
+[ RUN      ] Activity.SubmitRejectedWhenNotDraft
+[       OK ] Activity.SubmitRejectedWhenNotDraft (0 ms)
+[ RUN      ] Activity.EnrollWindowIsHalfOpen
+[       OK ] Activity.EnrollWindowIsHalfOpen (0 ms)
+[ RUN      ] Activity.CanEnrollNeedsPublishedStateAndOpenWindow
+[       OK ] Activity.CanEnrollNeedsPublishedStateAndOpenWindow (0 ms)
+[----------] 5 tests from Activity (2 ms total)
+
+[----------] 6 tests from Enrollment
+[ RUN      ] Enrollment.DefaultValuesMatchDesign
+[       OK ] Enrollment.DefaultValuesMatchDesign (0 ms)
+[ RUN      ] Enrollment.OccupiesQuotaCoversFiveStates
+[       OK ] Enrollment.OccupiesQuotaCoversFiveStates (0 ms)
+[ RUN      ] Enrollment.ClosedAndActiveFlags
+[       OK ] Enrollment.ClosedAndActiveFlags (0 ms)
+[ RUN      ] Enrollment.CancelAllowedBeforeDeadline
+[       OK ] Enrollment.CancelAllowedBeforeDeadline (0 ms)
+[ RUN      ] Enrollment.CancelRejectedAfterDeadline
+[       OK ] Enrollment.CancelRejectedAfterDeadline (0 ms)
+[ RUN      ] Enrollment.CancelRejectedForCheckedInAndTerminalStates
+[       OK ] Enrollment.CancelRejectedForCheckedInAndTerminalStates (0 ms)
+[----------] 6 tests from Enrollment (3 ms total)
+
+[----------] 5 tests from WaitlistQueue
+[ RUN      ] WaitlistQueue.EnqueueReturnsPositionAndMarksWaitlisted
+[       OK ] WaitlistQueue.EnqueueReturnsPositionAndMarksWaitlisted (0 ms)
+[ RUN      ] WaitlistQueue.HeadOfEmptyQueueIsEmptyString
+[       OK ] WaitlistQueue.HeadOfEmptyQueueIsEmptyString (0 ms)
+[ RUN      ] WaitlistQueue.RemoveLeavesOtherPositionsIntact
+[       OK ] WaitlistQueue.RemoveLeavesOtherPositionsIntact (0 ms)
+[ RUN      ] WaitlistQueue.BlockedParticipantsAreTracked
+[       OK ] WaitlistQueue.BlockedParticipantsAreTracked (0 ms)
+[ RUN      ] WaitlistQueue.CloseIsStickyAndLoadKeepsOrder
+[       OK ] WaitlistQueue.CloseIsStickyAndLoadKeepsOrder (0 ms)
+[----------] 5 tests from WaitlistQueue (3 ms total)
+
+[----------] 1 test from ReviewRecords
+[ RUN      ] ReviewRecords.DefaultConstructorsZeroIdentifiers
+[       OK ] ReviewRecords.DefaultConstructorsZeroIdentifiers (0 ms)
+[----------] 1 test from ReviewRecords (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 63 tests from 10 test suites ran. (111 ms total)
+[  PASSED  ] 63 tests.

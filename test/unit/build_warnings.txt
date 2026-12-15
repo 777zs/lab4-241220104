@@ -1,0 +1,32 @@
+src/common/common.cpp: In function ‘std::string str::Yuan(int64_t)’:
+src/common/common.cpp:295:34: warning: format ‘%lld’ expects argument of type ‘long long int’, but argument 4 has type ‘int64_t’ {aka ‘long int’} [-Wformat=]
+  295 |   snprintf(buf, sizeof(buf), "%lld.%02lld",
+      |                               ~~~^
+      |                                  |
+      |                                  long long int
+      |                               %ld
+  296 |            static_cast<int64_t>(yuan), static_cast<int64_t>(fen));
+      |            ~~~~~~~~~~~~~~~~~~~~~~~~~~
+      |            |
+      |            int64_t {aka long int}
+src/common/common.cpp:295:41: warning: format ‘%lld’ expects argument of type ‘long long int’, but argument 5 has type ‘int64_t’ {aka ‘long int’} [-Wformat=]
+  295 |   snprintf(buf, sizeof(buf), "%lld.%02lld",
+      |                                    ~~~~~^
+      |                                         |
+      |                                         long long int
+      |                                    %02ld
+  296 |            static_cast<int64_t>(yuan), static_cast<int64_t>(fen));
+      |                                        ~~~~~~~~~~~~~~~~~~~~~~~~~
+      |                                        |
+      |                                        int64_t {aka long int}
+src/common/common.cpp:295:36: warning: ‘%02lld’ directive output may be truncated writing between 2 and 20 bytes into a region of size between 11 and 30 [-Wformat-truncation=]
+  295 |   snprintf(buf, sizeof(buf), "%lld.%02lld",
+      |                                    ^~~~~~
+src/common/common.cpp:295:30: note: directive argument in the range [-9223372036854775807, 9223372036854775807]
+  295 |   snprintf(buf, sizeof(buf), "%lld.%02lld",
+      |                              ^~~~~~~~~~~~~
+src/common/common.cpp:295:11: note: ‘snprintf’ output between 5 and 42 bytes into a destination of size 32
+  295 |   snprintf(buf, sizeof(buf), "%lld.%02lld",
+      |   ~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  296 |            static_cast<int64_t>(yuan), static_cast<int64_t>(fen));
+      |            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~

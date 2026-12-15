@@ -1,0 +1,70 @@
+# 实验四持续集成：代码推送后自动编译并执行全部自动化测试
+name: Lab4 CI
+
+# 触发条件：推送到 main 分支，或向 main 发起 Pull Request
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  build-and-test:
+    # 运行环境：GitHub 托管的最新 Ubuntu
+    runs-on: ubuntu-latest
+
+    steps:
+      # 第一步：检出仓库代码
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      # 第二步：安装编译工具与 GoogleTest
+      - name: Install toolchain
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y g++ libgtest-dev
+
+      # 第三步：编译票务系统主程序
+      - name: Build project
+        run: |
+          mkdir -p build
+          g++ -std=c++17 -Wall -Wextra -O2 -I project/src \
+            $(find project/src -name '*.cpp' | sort) \
+            -pthread -o build/ticket
+
+      # 第四步：运行项目自带的 15 条用例、103 条断言
+      - name: Run built-in test suite
+        run: ./build/ticket --test
+
+      # 第五步：编译领域层单元测试（GoogleTest）
+      - name: Build unit tests
+        run: |
+          g++ -std=c++17 -O1 -g --coverage -I project/src \
+            test/unit/test_state_machine.cpp \
+            test/unit/test_domain_entities.cpp \
+            project/src/domain/domain.cpp \
+            project/src/common/common.cpp \
+            project/src/common/clock.cpp \
+            project/src/common/crypto.cpp \
+            -lgtest -lgtest_main -pthread -o build/unit_tests
+
+      # 第六步：执行单元测试
+      - name: Run unit tests
+        run: ./build/unit_tests --gtest_color=no
+
+      # 第七步：编译并执行集成测试（八个模块的业务链）
+      - name: Build and run integration test
+        run: |
+          g++ -std=c++17 -O1 -g -I project/src \
+            test/integration/integration_test.cpp \
+            $(find project/src -name '*.cpp' ! -name 'main.cpp' | sort) \
+            -pthread -o build/integration_test
+          ./build/integration_test
+
+      # 第八步：统计领域层行覆盖率，作为构建日志保留
+      - name: Coverage report
+        run: |
+          sudo apt-get install -y gcovr
+          gcovr build --root . --filter 'project/src/domain/domain\.cpp' \
+            --txt --txt-metric line
+        continue-on-error: true
