@@ -1,0 +1,4 @@
+/lab4/test/integration/integration_test.cpp: In function ‘int main(int, char**)’:
+/lab4/test/integration/integration_test.cpp:189:14: warning: ignoring return value of ‘int system(const char*)’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  189 |   std::system(("mkdir -p " + dir).c_str());
+      |   ~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~

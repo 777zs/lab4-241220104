@@ -206,6 +206,7 @@ struct Enrollment {
 // 候补队列（票种上的行为入口，REQ-009、021）
 class WaitlistQueue {
  public:
+  WaitlistQueue();   // closed_ 必须显式初始化，否则读到栈上的残留值
   // 入队并返回位次（从 1 开始，按受理时间排序）
   int enqueue(Enrollment* e);
   // 队首候补记录编号，空队列返回空串

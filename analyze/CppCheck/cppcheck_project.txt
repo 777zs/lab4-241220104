@@ -1,5 +1,4 @@
 Checking src/api/facade.cpp ...
-src/domain/domain.h:207: [style/noConstructor] The class 'WaitlistQueue' does not declare a constructor although it has private member variables which likely require initialization.
 src/api/facade.h:86: [performance/functionStatic] Technically the member function 'Facade::DescribeTicket' can be static (but you may consider moving to unnamed namespace).
 src/api/facade.h:88: [performance/functionStatic] Technically the member function 'Facade::ReplacementCountdown' can be static (but you may consider moving to unnamed namespace).
 src/services/app.h:21: [style/missingOverride] The function 'append' overrides a function in a base class but is not marked with a 'override' specifier.
@@ -52,10 +51,10 @@ src/domain/domain.cpp:190: [performance/useInitializationList] Variable 'title' 
 src/domain/domain.cpp:191: [performance/useInitializationList] Variable 'category' is assigned in constructor body. Consider performing initialization in initialization list.
 src/domain/domain.cpp:192: [performance/useInitializationList] Variable 'club' is assigned in constructor body. Consider performing initialization in initialization list.
 src/domain/domain.cpp:193: [performance/useInitializationList] Variable 'campus' is assigned in constructor body. Consider performing initialization in initialization list.
-src/domain/domain.cpp:595: [performance/useInitializationList] Variable 'objectId' is assigned in constructor body. Consider performing initialization in initialization list.
-src/domain/domain.cpp:596: [performance/useInitializationList] Variable 'result' is assigned in constructor body. Consider performing initialization in initialization list.
-src/domain/domain.cpp:597: [performance/useInitializationList] Variable 'detail' is assigned in constructor body. Consider performing initialization in initialization list.
-src/domain/domain.h:267: [performance/functionStatic] Technically the member function 'EnrollmentStateMachine::IsForbidden' can be static (but you may consider moving to unnamed namespace).
+src/domain/domain.cpp:597: [performance/useInitializationList] Variable 'objectId' is assigned in constructor body. Consider performing initialization in initialization list.
+src/domain/domain.cpp:598: [performance/useInitializationList] Variable 'result' is assigned in constructor body. Consider performing initialization in initialization list.
+src/domain/domain.cpp:599: [performance/useInitializationList] Variable 'detail' is assigned in constructor body. Consider performing initialization in initialization list.
+src/domain/domain.h:268: [performance/functionStatic] Technically the member function 'EnrollmentStateMachine::IsForbidden' can be static (but you may consider moving to unnamed namespace).
 src/domain/domain.cpp:43: [style/funcArgNamesDifferent] Function 'Account' argument 4 names different: declaration 'role' definition 'r'.
 src/domain/domain.cpp:112: [style/funcArgNamesDifferent] Function 'TicketChecker' argument 4 names different: declaration 'authorizedActivity' definition 'activity'.
 src/domain/domain.cpp:138: [style/funcArgNamesDifferent] Function 'TicketType' argument 2 names different: declaration 'sessionId' definition 'sess'.
@@ -76,21 +75,21 @@ src/domain/domain.cpp:186: [style/funcArgNamesDifferent] Function 'Activity' arg
 src/domain/domain.cpp:187: [style/funcArgNamesDifferent] Function 'Activity' argument 6 names different: declaration 'campus' definition 'camp'.
 src/domain/domain.cpp:187: [style/funcArgNamesDifferent] Function 'Activity' argument 7 names different: declaration 'enrollStartTime' definition 'start'.
 src/domain/domain.cpp:187: [style/funcArgNamesDifferent] Function 'Activity' argument 8 names different: declaration 'enrollEndTime' definition 'end'.
-src/domain/domain.cpp:324: [style/funcArgNamesDifferent] Function 'invariantHolds' argument 3 names different: declaration 'confirmedCount' definition 'confirmed'.
-src/domain/domain.cpp:324: [style/funcArgNamesDifferent] Function 'invariantHolds' argument 4 names different: declaration 'pendingPayCount' definition 'pendingPay'.
-src/domain/domain.cpp:325: [style/funcArgNamesDifferent] Function 'invariantHolds' argument 5 names different: declaration 'replacementPendingCount' definition 'replacementPending'.
-src/domain/domain.cpp:330: [style/funcArgNamesDifferent] Function 'Residual' argument 3 names different: declaration 'confirmedCount' definition 'confirmed'.
-src/domain/domain.cpp:331: [style/funcArgNamesDifferent] Function 'Residual' argument 4 names different: declaration 'pendingPayCount' definition 'pendingPay'.
-src/domain/domain.cpp:331: [style/funcArgNamesDifferent] Function 'Residual' argument 5 names different: declaration 'replacementPendingCount' definition 'replacementPending'.
-src/domain/domain.cpp:342: [style/funcArgNamesDifferent] Function 'DescribeBound' argument 1 names different: declaration 'remainingCount' definition 'remaining'.
-src/domain/domain.cpp:342: [style/funcArgNamesDifferent] Function 'DescribeBound' argument 2 names different: declaration 'confirmedCount' definition 'confirmed'.
-src/domain/domain.cpp:343: [style/funcArgNamesDifferent] Function 'DescribeBound' argument 3 names different: declaration 'pendingPayCount' definition 'pendingPay'.
-src/domain/domain.cpp:344: [style/funcArgNamesDifferent] Function 'DescribeBound' argument 4 names different: declaration 'replacementPendingCount' definition 'replacementPending'.
-src/domain/domain.cpp:590: [style/funcArgNamesDifferent] Function 'LogEntry' argument 1 names different: declaration 'type' definition 't'.
-src/domain/domain.cpp:590: [style/funcArgNamesDifferent] Function 'LogEntry' argument 2 names different: declaration 'operatorId' definition 'op'.
-src/domain/domain.cpp:590: [style/funcArgNamesDifferent] Function 'LogEntry' argument 3 names different: declaration 'objectId' definition 'obj'.
-src/domain/domain.cpp:591: [style/funcArgNamesDifferent] Function 'LogEntry' argument 4 names different: declaration 'result' definition 'res'.
-src/domain/domain.cpp:591: [style/funcArgNamesDifferent] Function 'LogEntry' argument 5 names different: declaration 'detail' definition 'd'.
+src/domain/domain.cpp:326: [style/funcArgNamesDifferent] Function 'invariantHolds' argument 3 names different: declaration 'confirmedCount' definition 'confirmed'.
+src/domain/domain.cpp:326: [style/funcArgNamesDifferent] Function 'invariantHolds' argument 4 names different: declaration 'pendingPayCount' definition 'pendingPay'.
+src/domain/domain.cpp:327: [style/funcArgNamesDifferent] Function 'invariantHolds' argument 5 names different: declaration 'replacementPendingCount' definition 'replacementPending'.
+src/domain/domain.cpp:332: [style/funcArgNamesDifferent] Function 'Residual' argument 3 names different: declaration 'confirmedCount' definition 'confirmed'.
+src/domain/domain.cpp:333: [style/funcArgNamesDifferent] Function 'Residual' argument 4 names different: declaration 'pendingPayCount' definition 'pendingPay'.
+src/domain/domain.cpp:333: [style/funcArgNamesDifferent] Function 'Residual' argument 5 names different: declaration 'replacementPendingCount' definition 'replacementPending'.
+src/domain/domain.cpp:344: [style/funcArgNamesDifferent] Function 'DescribeBound' argument 1 names different: declaration 'remainingCount' definition 'remaining'.
+src/domain/domain.cpp:344: [style/funcArgNamesDifferent] Function 'DescribeBound' argument 2 names different: declaration 'confirmedCount' definition 'confirmed'.
+src/domain/domain.cpp:345: [style/funcArgNamesDifferent] Function 'DescribeBound' argument 3 names different: declaration 'pendingPayCount' definition 'pendingPay'.
+src/domain/domain.cpp:346: [style/funcArgNamesDifferent] Function 'DescribeBound' argument 4 names different: declaration 'replacementPendingCount' definition 'replacementPending'.
+src/domain/domain.cpp:592: [style/funcArgNamesDifferent] Function 'LogEntry' argument 1 names different: declaration 'type' definition 't'.
+src/domain/domain.cpp:592: [style/funcArgNamesDifferent] Function 'LogEntry' argument 2 names different: declaration 'operatorId' definition 'op'.
+src/domain/domain.cpp:592: [style/funcArgNamesDifferent] Function 'LogEntry' argument 3 names different: declaration 'objectId' definition 'obj'.
+src/domain/domain.cpp:593: [style/funcArgNamesDifferent] Function 'LogEntry' argument 4 names different: declaration 'result' definition 'res'.
+src/domain/domain.cpp:593: [style/funcArgNamesDifferent] Function 'LogEntry' argument 5 names different: declaration 'detail' definition 'd'.
 6/20 files checked 25% done
 Checking src/infra/csv_store.cpp ...
 7/20 files checked 31% done

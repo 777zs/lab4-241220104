@@ -277,6 +277,8 @@ Result Enrollment::requestCancel(int64_t nowSeconds,
   return Result::Success("可以取消");
 }
 
+WaitlistQueue::WaitlistQueue() { closed_ = false; }
+
 int WaitlistQueue::enqueue(Enrollment* e) {
   order_.push_back(e->enrollNo);
   e->status = ENR_WAITLISTED;
