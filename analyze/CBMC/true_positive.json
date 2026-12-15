@@ -1,9 +1,0 @@
-{
-  "1": {
-    "CWE": "CWE-191",
-    "name": "SizeUnderflowOnNameSuffix",
-    "File": "test/formal/name_suffix_check.c",
-    "Line": "35",
-    "At": "assert(bad <= len) 被反例推翻：len=0 时 bad=18446744073709551612，对应 support_services.cpp:89 的 substr 下溢"
-  }
-}

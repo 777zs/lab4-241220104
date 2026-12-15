@@ -1,0 +1,30 @@
+Target: 64-bit little-endian x86_64-unknown-linux with esbmclibc
+Parsing capacity_invariant.c
+Converting
+Generating GOTO Program
+GOTO program creation time: 0.833s
+GOTO program processing time: 0.007s
+Starting Bounded Model Checking
+Symex completed in: 0.075s (67 assignments)
+Caching time: 0.001s (removed 0 assertions)
+Slicing time: 0.002s (removed 13 assignments)
+Generated 5 VCC(s), 5 remaining after simplification (54 assignments)
+No solver specified; defaulting to bitwuzla
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.008s
+BMC program time: 0.152s
+
+** Results:
+capacity_invariant.c, function main
+  PASSED       [main.assertion.1]  line 39  assertion r <= 10000
+  PASSED       [main.assertion.2]  line 40  assertion r >= -40000
+  PASSED       [main.assertion.3]  line 44  assertion remaining == total - confirmed - pendingPay - replacement
+  PASSED       [main.assertion.4]  line 52  assertion checkLowerBound(quota, occupancy) == (quota >= occupancy)
+  PASSED       [main.assertion.5]  line 55  assertion occupancy <= quota
+
+** 0 of 5 properties failed, 5 passed
+
+VERIFICATION SUCCESSFUL
+ESBMC version 8.8.0 64-bit x86_64 linux

@@ -1,0 +1,9 @@
+{
+  "1": {
+    "CWE": "CWE-191",
+    "name": "SizeUnderflowOnNameSuffix",
+    "File": "src/services/support_services.cpp",
+    "Line": "89",
+    "At": "hits = MatchByNameSuffix(key.substr(key.size() - 4)); 建模验证给出反例 len=0，下标 0xFFFFFFFFFFFFFFFC，即 size_t 下溢"
+  }
+}

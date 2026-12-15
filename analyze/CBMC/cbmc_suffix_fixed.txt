@@ -1,4 +1,0 @@
-[main.assertion.1] line 30 assertion pos <= len: SUCCESS
-
-** 0 of 1 failed (1 iterations)
-VERIFICATION SUCCESSFUL

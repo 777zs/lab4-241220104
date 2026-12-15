@@ -1,0 +1,5 @@
+Caching time: 0.000s (removed 0 assertions)
+Violated property:
+  assertion bad <= len
+  NOT CHECKED  [main.assertion.1]  line 30  assertion pos <= len
+  FAILED       [main.assertion.2]  line 35  assertion bad <= len

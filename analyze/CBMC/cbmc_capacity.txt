@@ -1,8 +1,0 @@
-[main.assertion.1] line 41 assertion r <= 10000: SUCCESS
-[main.assertion.2] line 42 assertion r >= -40000: SUCCESS
-[main.assertion.3] line 46 assertion remaining == total - confirmed - pendingPay - replacement: SUCCESS
-[main.assertion.4] line 54 assertion checkLowerBound(quota, occupancy) == (quota >= occupancy): SUCCESS
-[main.assertion.5] line 57 assertion occupancy <= quota: SUCCESS
-
-** 0 of 5 failed (1 iterations)
-VERIFICATION SUCCESSFUL

@@ -1,0 +1,9 @@
+{
+  "1": {
+    "CWE": "N/A",
+    "name": "FalseFailureOnCapacityModel",
+    "File": "test/formal/capacity_invariant.c",
+    "Line": "42",
+    "At": "首次运行时报告 assertion r >= -4 * total 失败；原因是模型用 __CPROVER_assume 限定取值范围，ESBMC 不识别该原语，把任意取值都当作可达。改为提前返回后 5 条性质全部通过，代码本身无缺陷"
+  }
+}

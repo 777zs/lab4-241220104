@@ -1,0 +1,26 @@
+Target: 64-bit little-endian x86_64-unknown-linux with esbmclibc
+Parsing /tmp/suffix_fixed.c
+Converting
+Generating GOTO Program
+GOTO program creation time: 0.738s
+GOTO program processing time: 0.017s
+Starting Bounded Model Checking
+Symex completed in: 0.024s (24 assignments)
+Caching time: 0.001s (removed 0 assertions)
+Slicing time: 0.003s (removed 16 assignments)
+Generated 1 VCC(s), 1 remaining after simplification (8 assignments)
+No solver specified; defaulting to bitwuzla
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.016s
+BMC program time: 0.098s
+
+** Results:
+/tmp/suffix_fixed.c, function main
+  PASSED       [main.assertion.1]  line 23  assertion pos <= len
+
+** 0 of 1 properties failed, 1 passed
+
+VERIFICATION SUCCESSFUL
+ESBMC version 8.8.0 64-bit x86_64 linux
